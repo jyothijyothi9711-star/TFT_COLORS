@@ -1,0 +1,19 @@
+{
+  "name": "TFT_COLORS",
+  "version": "1.0.0",
+  "description": "Named colors and the complete 16-bit RGB565 color space.",
+  "keywords": ["arduino", "tft", "rgb565", "color"],
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/jyothijyothi9711-star/TFT_COLORS.git"
+  },
+  "authors": [
+    {
+      "name": "Your Name",
+      "maintainer": true
+    }
+  ],
+  "frameworks": ["arduino"],
+  "platforms": "*",
+  "headers": ["Colournew.h"]
+}
